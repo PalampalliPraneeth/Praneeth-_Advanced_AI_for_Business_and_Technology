@@ -31,4 +31,4 @@ I used ChatGPT, a generative AI tool, to support my work on these projects. I us
 - Project 7: AI-Driven Back-Office Automation (Finance, Ops & Strategy)<br>
 <br>
 ## Link to the Project Notebooks<br>
-[[[Link to Projects on Google Drive](PASTE-YOUR-PUBLIC-DRIVE-LINK-HERE)<br>](https://colab.research.google.com/drive/1SO8gBWaES-0n6tHgj0ya6CyfufFFyq8i?usp=sharing)](https://colab.research.google.com/drive/1SO8gBWaES-0n6tHgj0ya6CyfufFFyq8i?usp=sharing)
+https://drive.google.com/drive/folders/1nHBwd8LXYmZH0r06OtwW-Hd414eizfhs?usp=sharing
